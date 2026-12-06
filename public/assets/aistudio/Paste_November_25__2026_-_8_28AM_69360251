@@ -1,0 +1,1603 @@
+# BUILD: THE MUSEUM OF UNLIVED LIVES
+### An immersive, cinematic, psychologically moving digital museum
+
+Build a complete, production-quality, full-stack interactive website called **The Museum of Unlived Lives**.
+
+This must NOT look like a conventional website, SaaS dashboard, template, portfolio, AI landing page, or storytelling blog.
+
+It must feel like entering a mysterious physical museum that exists outside time—a place containing the lives people could have lived if they had made different choices.
+
+The project should be an emotionally immersive experience, visually extraordinary, technically functional, and architecturally sound.
+
+The user should feel like they are exploring a real place, not scrolling through a website.
+
+---
+
+# 1. CORE CONCEPT
+
+The museum contains alternative lives that could have existed because of a decision, coincidence, missed opportunity, fear, love, ambition, or circumstance.
+
+Visitors enter an abandoned, timeless architectural space and explore individual exhibitions.
+
+Each exhibition represents an alternative existence.
+
+Examples:
+
+- The life in which you moved to another country.
+- The life in which you pursued your childhood dream.
+- The person you almost loved.
+- The conversation you never had.
+- The life in which you chose stability over ambition.
+- The life in which you took the risk.
+- The life in which you stayed.
+- The ordinary life you overlooked.
+- The version of you that never gave up.
+- The version of you that gave up and found peace.
+
+The museum must not claim to predict alternate futures or know a visitor's destiny.
+
+These lives are fictional, reflective experiences created through storytelling and visitor interaction.
+
+The emotional theme is:
+
+"Nostalgia for something that never happened."
+
+---
+
+# 2. DESIGN PHILOSOPHY
+
+Design an experience inspired by:
+
+- High-end cinematic production design.
+- Brutalist and classical museum architecture.
+- Liminal spaces.
+- Architectural photography.
+- Analog film.
+- Editorial typography.
+- Interactive digital art.
+- Psychological storytelling.
+- Ambient music.
+- Minimalist luxury.
+- Slow, deliberate motion.
+
+Avoid:
+
+- Generic AI website aesthetics.
+- Excessive purple gradients.
+- Neon cyberpunk.
+- Glassmorphism everywhere.
+- Cards for every content element.
+- Rounded SaaS dashboards.
+- Generic stock photos.
+- Emoji-based design.
+- Constant animations.
+- Excessive text.
+- Loud UI.
+- Typical navbar and hero-section structure.
+
+The experience should be restrained, haunting, elegant, atmospheric, and emotionally intelligent.
+
+Every animation must serve the atmosphere.
+
+Every sound must serve the experience.
+
+Every visual detail must feel intentional.
+
+---
+
+# 3. TECHNICAL STACK
+
+Use the following stack wherever supported:
+
+Frontend:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion for interface animation
+- GSAP for cinematic timelines and scroll interactions
+- Three.js / React Three Fiber for spatial environments and 3D experiences
+- Lenis for smooth scrolling, if compatible with accessibility and performance
+
+Backend:
+- Supabase
+- PostgreSQL
+- Supabase Auth
+- Supabase Storage
+- Edge Functions for secure server-side logic where needed
+
+Additional:
+- Web Audio API for audio processing and procedural ambient effects
+- Howler.js or a similarly reliable audio library for audio playback
+- React Router for navigation
+- Zustand or another lightweight state management library
+- Zod for data validation
+- Lucide icons used sparingly
+
+Do not use mock data as a substitute for real functionality in production features.
+
+If any integration is unavailable, implement a functional fallback and clearly isolate the integration so it can be configured later.
+
+---
+
+# 4. EXPERIENCE FLOW
+
+The website must have a continuous narrative experience.
+
+Visitors should be able to enter without registering.
+
+The complete experience should follow this sequence:
+
+1. The Threshold
+2. The Entrance
+3. The Museum Lobby
+4. The Gallery of Unlived Lives
+5. Individual Life Exhibitions
+6. Personal Reflection
+7. The Mirror Room
+8. The Exit
+9. The Afterimage
+
+Transitions must be cinematic but must not trap users or make navigation frustrating.
+
+Allow visitors to leave, skip animations, return to the lobby, and revisit previously discovered exhibitions.
+
+---
+
+# 5. THE THRESHOLD — OPENING EXPERIENCE
+
+Create an immersive opening screen.
+
+Background:
+- Near-black environment.
+- A monumental doorway barely visible in the darkness.
+- Atmospheric fog.
+- Very subtle dust particles.
+- Faint light leaking through the door.
+- Slow camera movement.
+- No conventional navigation bar.
+
+Text appears slowly:
+
+"Somewhere, there is a version of you
+who made a different choice."
+
+Then:
+
+"Somewhere, that life is still happening."
+
+Then a single action:
+
+ENTER THE MUSEUM
+
+The button should feel like an architectural inscription, not a normal web button.
+
+On entering:
+
+- Slowly fade the initial text.
+- Begin ambient audio if the visitor has enabled sound.
+- Reveal the architectural environment.
+- Transition through the doorway.
+- Move the camera into the museum lobby.
+
+Do not force sound to autoplay.
+
+Browser restrictions must be respected.
+
+Audio begins only after the user interaction or explicit permission.
+
+Provide an elegant skip-intro control.
+
+---
+
+# 6. THE MUSEUM LOBBY
+
+Create an enormous architectural environment.
+
+The visitor should feel physically small inside it.
+
+Visual features:
+
+- Monumental ceilings.
+- Endless corridors.
+- Dark stone.
+- Marble surfaces.
+- Aged concrete.
+- Dust particles.
+- Light shafts.
+- Subtle reflections.
+- Atmospheric fog.
+- Distant doorways.
+- Warm light from exhibition rooms.
+- Deep shadows.
+- Minimal signage.
+
+Use Three.js when practical for a navigable spatial experience.
+
+If full 3D performance is not possible on a device, provide a high-quality fallback using layered 2.5D environments, animated backgrounds, parallax and cinematic transitions.
+
+The lobby should contain several distinct exhibition entrances.
+
+Each entrance should have:
+
+- A title.
+- A brief description.
+- A unique architectural identity.
+- A visual symbol.
+- A subtle audio signature.
+- A clear interaction.
+
+Visitors must be able to move between exhibitions.
+
+Implement both:
+- An immersive spatial navigation mode.
+- An accessible exhibition directory/list mode.
+
+---
+
+# 7. THE EXHIBITION COLLECTION
+
+Create at least 10 fully written exhibitions.
+
+Each exhibition must have:
+
+- Unique title.
+- Unique premise.
+- Original narrative.
+- Unique environment.
+- Atmospheric audio identity.
+- Interactive artifacts.
+- At least 3 discoverable objects.
+- A beginning, progression and ending.
+- Reflection prompts.
+- A visitor choice.
+- A memorable closing line.
+
+Do not use placeholder text or duplicate narratives.
+
+## Exhibition 01 — THE CITY YOU NEVER MOVED TO
+
+Premise:
+
+You had the opportunity to leave.
+
+You didn't.
+
+Now explore a fictional life in another city.
+
+Environment:
+
+- Apartment window.
+- Rain.
+- Distant city lights.
+- Train station.
+- A small coffee shop.
+- A quiet rented room.
+- Street sounds.
+
+Artifacts:
+
+- A train ticket.
+- A photograph of a rented apartment.
+- An unfinished letter.
+- A key.
+- A postcard.
+
+Interaction:
+
+Visitors click artifacts to reveal fragments of this alternative life.
+
+The visitor may discover that the alternative life wasn't necessarily happier.
+
+Closing:
+
+"Somewhere, you stayed.
+Somewhere, you left.
+Neither life knew what the other was missing."
+
+---
+
+## Exhibition 02 — THE WORDS YOU NEVER SAID
+
+Premise:
+
+A museum dedicated to conversations that never happened.
+
+Environment:
+
+- A dark room.
+- Two empty chairs.
+- A table.
+- A lamp.
+- A sealed envelope.
+
+Artifacts:
+
+- An unsent letter.
+- A recorded voicemail that was never sent.
+- A conversation transcript.
+- A blank page.
+
+Visitors can optionally write their own unsent message.
+
+The message must remain private unless they explicitly choose to save it.
+
+Do not automatically publish personal messages.
+
+Closing:
+
+"Some words disappear when spoken.
+Others disappear because they never were."
+
+---
+
+## Exhibition 03 — THE PERSON YOU ALMOST LOVED
+
+Premise:
+
+A relationship that existed only in possibility.
+
+Environment:
+
+- A train platform.
+- A rainy window.
+- A café.
+- Two cups of coffee.
+- A corridor with fading footsteps.
+
+Artifacts:
+
+- An old photograph.
+- A receipt.
+- A song title.
+- A message that was never answered.
+
+Let visitors uncover fragments of the story in nonlinear order.
+
+Do not make the story melodramatic.
+
+The emotional effect should come from subtle details.
+
+---
+
+## Exhibition 04 — THE LIFE YOU WERE AFRAID TO CHOOSE
+
+Premise:
+
+The life you wanted, but were afraid to pursue.
+
+Environment:
+
+- A theatre.
+- A studio.
+- An unfinished workspace.
+- A stage with a single spotlight.
+
+Artifacts:
+
+- An unfinished painting.
+- A rejected application.
+- A notebook.
+- A musical instrument.
+- An unfinished project.
+
+Visitors explore what happened in this alternative life.
+
+Closing:
+
+"Fear protected you from failure.
+It may also have protected you from finding out."
+
+---
+
+## Exhibition 05 — THE ORDINARY LIFE
+
+Premise:
+
+A life without extraordinary achievements.
+
+A quiet home.
+
+A partner.
+
+A garden.
+
+A Sunday morning.
+
+A familiar neighbourhood.
+
+A stable routine.
+
+Nothing monumental.
+
+Make this exhibition surprisingly beautiful.
+
+Challenge the idea that an extraordinary life must be loud.
+
+Closing:
+
+"You spent so long looking for a remarkable life
+that you almost missed the life that was remarkable to you."
+
+---
+
+## Exhibition 06 — THE VERSION THAT DIDN'T GIVE UP
+
+Premise:
+
+A fictional life where you continued pursuing something despite repeated failure.
+
+Environment:
+
+- An old workshop.
+- Notes.
+- Failed prototypes.
+- Progress marks.
+- A calendar.
+
+Artifacts show small progress over many years.
+
+This exhibition should not become motivational propaganda.
+
+It should show sacrifice, uncertainty, boredom, loss and the eventual consequences of persistence.
+
+---
+
+## Exhibition 07 — THE HOUSE YOU GREW UP IN
+
+Premise:
+
+A reconstructed childhood home.
+
+Rooms should contain interactive objects.
+
+- An old clock.
+- A family photograph.
+- A school bag.
+- A toy.
+- A window.
+- A kitchen.
+- A familiar sound.
+
+The visitor explores memories that may feel familiar but are fictional.
+
+Allow the visitor to associate an artifact with their own memory.
+
+Do not claim the website knows the visitor's childhood.
+
+---
+
+## Exhibition 08 — THE CALL YOU DIDN'T MAKE
+
+Premise:
+
+A single phone call could have changed a relationship, a career, a friendship or a life.
+
+Environment:
+
+- A telephone.
+- A dark room.
+- A ticking clock.
+
+The visitor explores multiple fictional outcomes.
+
+Every outcome must be uncertain.
+
+Never present one outcome as objectively better.
+
+---
+
+## Exhibition 09 — THE LIFE THAT NEVER NEEDED TO PROVE ANYTHING
+
+Premise:
+
+A version of you that stopped chasing validation.
+
+No awards.
+
+No audience.
+
+No achievement wall.
+
+A peaceful, private life.
+
+Environment:
+
+- A beautiful natural landscape.
+- A quiet cabin.
+- Morning sunlight.
+- Wind.
+- A book.
+- An open window.
+
+Closing:
+
+"Nobody knew how extraordinary this life was.
+That was the point."
+
+---
+
+## Exhibition 10 — THE LAST ROOM
+
+This is the emotional climax of the museum.
+
+The room contains:
+
+- A large mirror.
+- No artifacts.
+- No other visitors.
+- No soundtrack initially.
+
+The visitor sees their own reflection or a symbolic representation of the visitor.
+
+The text appears:
+
+"All these lives were possible in stories.
+
+This one is still happening."
+
+Then:
+
+"You cannot return to every road.
+
+But you are still standing on one."
+
+Do not force the user to make a dramatic decision.
+
+Allow them to stay in the room, leave, or continue to the exit.
+
+---
+
+# 8. ARTIFACT INTERACTION SYSTEM
+
+Every exhibition must contain interactive artifacts.
+
+Artifact interaction types:
+
+- Click to inspect.
+- Hover to reveal subtle information.
+- Drag to rotate or manipulate when appropriate.
+- Open letters.
+- Examine photographs.
+- Play audio recordings.
+- Discover hidden notes.
+- Reveal timeline fragments.
+- Unlock additional narrative passages.
+
+Create a reusable artifact interaction system.
+
+Artifact states:
+
+- Undiscovered.
+- Discovered.
+- Examined.
+- Completed.
+
+Persist artifact discovery across sessions for authenticated users.
+
+For guest users, use local persistence.
+
+Artifacts must have actual content.
+
+No empty buttons.
+
+No fake interactions.
+
+---
+
+# 9. PERSONALIZED ALTERNATIVE LIFE GENERATOR
+
+Create an interactive feature called:
+
+## "A Life That Could Have Been"
+
+The visitor answers optional questions.
+
+Examples:
+
+- What decision still crosses your mind?
+- What did you once want to become?
+- What opportunity did you walk away from?
+- What place have you always wanted to live in?
+- What would you pursue if nobody judged you?
+- What relationship or connection changed your direction?
+
+Visitors can skip any question.
+
+Use these answers to create a fictional alternative-life narrative.
+
+The narrative should contain:
+
+1. An alternative timeline.
+2. A place.
+3. A profession or pursuit.
+4. A relationship or meaningful connection.
+5. A major unexpected event.
+6. A difficult consequence.
+7. An ordinary moment.
+8. A reflection on what this life might have lost.
+9. A closing passage.
+
+Tone:
+
+Literary.
+
+Intimate.
+
+Subtle.
+
+Nonjudgmental.
+
+Do not tell users what their life would actually have become.
+
+Clearly identify generated narratives as fictional possibilities.
+
+AI integration:
+
+- Implement securely through server-side API calls.
+- Never expose API keys in frontend code.
+- Use an adaptable LLM provider.
+- Add a structured prompt system.
+- Validate input.
+- Limit output length.
+- Add rate limiting.
+- Provide a fallback narrative engine if AI is unavailable.
+
+The fallback engine should combine structured narrative templates, user selections and curated content.
+
+Do not block the experience because an AI service is unavailable.
+
+---
+
+# 10. PERSONAL MEMORY / PRIVATE JOURNAL
+
+Create an optional feature called:
+
+## "Things I Left Behind"
+
+Visitors can save:
+
+- Reflections.
+- Unsent letters.
+- Exhibition notes.
+- Personal thoughts.
+- Alternative-life narratives.
+- Artifacts they discovered.
+
+Guest mode:
+
+- Store information locally.
+- Allow export.
+- Allow deletion.
+
+Authenticated mode:
+
+- Store data securely in Supabase.
+- Ensure users can only access their own entries.
+- Provide editing and deletion.
+- Allow export of their journal.
+
+Privacy is critical.
+
+Never publish personal reflections.
+
+Never use user-generated sensitive content as public exhibition content.
+
+Never create a public profile by default.
+
+---
+
+# 11. THE MIRROR ROOM
+
+The Mirror Room should dynamically reflect the visitor's museum journey.
+
+It may display:
+
+- Exhibitions visited.
+- Artifacts discovered.
+- Choices made.
+- Time spent exploring.
+- Themes encountered.
+- A collection of selected fragments.
+
+Create a personal closing narrative based on the visitor's exploration.
+
+Example:
+
+"You entered looking for the life you might have lived.
+
+You spent the longest time in rooms devoted to things left unsaid.
+
+Perhaps the museum cannot tell you what you missed.
+
+Perhaps that was never its purpose."
+
+Narratives must be generated from actual user interaction data.
+
+Do not invent visits or decisions the user never made.
+
+---
+
+# 12. THE EXIT EXPERIENCE
+
+The exit must feel like leaving a physical building.
+
+The environment gradually becomes brighter.
+
+Audio changes.
+
+The camera moves toward a doorway.
+
+The visitor receives a final museum receipt.
+
+## MUSEUM VISITOR RECEIPT
+
+Include:
+
+- Visit date.
+- Exhibitions visited.
+- Artifacts discovered.
+- A selected passage.
+- Personal reflection if voluntarily entered.
+- A generated closing message.
+
+Provide options:
+
+- Download as a beautiful PDF.
+- Save to personal journal.
+- Copy text.
+- Share a privacy-safe visual card.
+
+The shareable card must not contain private journal entries unless the visitor explicitly selects them.
+
+The final screen:
+
+"Thank you for visiting.
+
+The lives you explored were not yours.
+
+The life you leave with is."
+
+Button:
+
+RETURN TO THE WORLD
+
+---
+
+# 13. CINEMATIC AUDIO SYSTEM
+
+Music and sound design are core features, not decorative additions.
+
+Build a persistent audio system that operates throughout the museum.
+
+## A. Ambient music
+
+Create a custom atmospheric soundscape with:
+
+- Soft drones.
+- Distant piano.
+- Reverb.
+- Low-frequency atmospheric tones.
+- Subtle strings.
+- Ambient textures.
+- Slow evolving pads.
+- Sparse melodic elements.
+- Occasional silence.
+
+The music should feel like:
+
+- Walking through an abandoned museum at night.
+- Remembering something you cannot quite recall.
+- Standing inside a dream.
+- Being alone in a massive building.
+
+Avoid:
+
+- Generic meditation music.
+- Epic cinematic trailer music.
+- Loud emotional crescendos.
+- Horror jump scares.
+- Excessive dramatic orchestration.
+
+## B. Dynamic exhibition soundscapes
+
+Each room should have its own sound environment.
+
+Examples:
+
+The City You Never Moved To:
+- Distant traffic.
+- Rain.
+- Train sounds.
+- Café ambience.
+- Soft city noise.
+
+The Words You Never Said:
+- Clock ticks.
+- Paper movement.
+- Pen writing.
+- Subtle room tone.
+
+The Person You Almost Loved:
+- Train station ambience.
+- Distant footsteps.
+- Rain against glass.
+- Soft café sounds.
+
+The House You Grew Up In:
+- Ceiling fan.
+- Distant birds.
+- Familiar household ambience.
+- Faint radio sounds.
+
+The Life You Were Afraid to Choose:
+- Studio ambience.
+- Pencil strokes.
+- Workshop sounds.
+- Soft instrument tones.
+
+The Last Room:
+- Gradually remove the soundtrack.
+- Introduce silence.
+- Allow subtle breathing room.
+
+## C. Interaction sound effects
+
+Add subtle sounds to:
+
+- Opening a door.
+- Entering an exhibition.
+- Inspecting an artifact.
+- Discovering an object.
+- Opening a letter.
+- Unlocking an archive.
+- Transitioning between rooms.
+- Returning to the lobby.
+
+Sound should never be excessive.
+
+## D. Audio controls
+
+Create a beautiful persistent audio interface.
+
+Features:
+
+- Master volume.
+- Music volume.
+- Ambient volume.
+- Effects volume.
+- Mute/unmute.
+- Audio on/off.
+- Soundscape selection where appropriate.
+- Fade transitions.
+- Remember audio preferences.
+- Keyboard-accessible controls.
+
+The audio control should appear as a minimal icon, not a large music player.
+
+For example:
+
+SOUND ON
+MUSIC — 38%
+AMBIENCE — 62%
+
+Audio must not start without user interaction.
+
+Use properly licensed, royalty-free audio, original generated audio, or procedural sound.
+
+Do not use copyrighted songs.
+
+If audio assets are unavailable, create procedural soundscapes using the Web Audio API.
+
+Create fallback sound generation for:
+
+- Drone ambience.
+- Wind.
+- Soft atmospheric noise.
+- Low-frequency tones.
+- Subtle bells.
+- Room reverberation.
+
+Ensure generated sounds are smooth, not harsh.
+
+Use audio crossfades when changing rooms.
+
+---
+
+# 14. CINEMATIC MOTION SYSTEM
+
+Use animation strategically.
+
+Implement:
+
+- Slow camera movements.
+- Door opening.
+- Fade transitions.
+- Depth-based parallax.
+- Dust particles.
+- Light beams.
+- Fog movement.
+- Text appearing letter-by-letter where appropriate.
+- Object discovery animations.
+- Smooth scene transitions.
+- Subtle hover effects.
+- Cinematic scrolling.
+
+Motion principles:
+
+- Slow.
+- Elegant.
+- Weighty.
+- Organic.
+- Non-linear.
+- Subtle.
+
+Avoid constant movement.
+
+Allow users to:
+
+- Skip animations.
+- Reduce motion.
+- Navigate immediately.
+- Disable effects.
+
+Respect prefers-reduced-motion.
+
+Do not create scroll hijacking.
+
+Do not trap users in a cinematic animation.
+
+---
+
+# 15. VISUAL DESIGN SYSTEM
+
+## Color palette
+
+Primary:
+- Obsidian: #090909
+- Charcoal: #141414
+- Stone: #282724
+- Warm ivory: #E7E0D4
+- Aged gold: #B39A70
+- Dust grey: #77736B
+- Soft white: #F2EFEA
+
+Use gold extremely sparingly.
+
+No excessive bright colors.
+
+## Typography
+
+Use sophisticated editorial fonts.
+
+Suggested pairings:
+
+- Cormorant Garamond for poetic headings.
+- Instrument Serif for exhibition titles.
+- Inter or Manrope for functional UI.
+- JetBrains Mono for archival identifiers and metadata.
+
+Large typography.
+
+Wide spacing.
+
+Minimal text.
+
+Clear hierarchy.
+
+## Interface details
+
+- Thin borders.
+- Small uppercase metadata.
+- Large cinematic titles.
+- Subtle grain.
+- Architectural composition.
+- Negative space.
+- Minimal icons.
+- Carefully controlled contrast.
+
+The website should resemble a digital art installation designed by a world-class creative studio.
+
+---
+
+# 16. RESPONSIVE EXPERIENCE
+
+The website must be fully functional across:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Desktop:
+
+- Full immersive spatial experience.
+- Mouse-based interactions.
+- Optional keyboard navigation.
+
+Mobile:
+
+- Touch navigation.
+- Simplified 3D.
+- Optimized rendering.
+- Portrait-oriented exhibitions.
+- Swipe or tap-based navigation.
+- Reduced particle density.
+- Efficient audio.
+
+Do not simply shrink the desktop interface.
+
+Redesign the experience intelligently for mobile.
+
+---
+
+# 17. FRONTEND FUNCTIONALITY
+
+Every element must be functional.
+
+Implement:
+
+- Landing screen.
+- Entrance transition.
+- Lobby.
+- Exhibition navigation.
+- Exhibition detail experiences.
+- Artifact inspection.
+- Narrative progression.
+- Visitor choices.
+- Discovery tracking.
+- Reflection forms.
+- Optional AI narrative generation.
+- Journal.
+- Audio controls.
+- Settings.
+- Exhibition directory.
+- Exit experience.
+- Visit receipt.
+- Save and resume.
+- Responsive navigation.
+- Keyboard navigation.
+- Error handling.
+- Loading states.
+- Empty states.
+
+No dead buttons.
+
+No fake links.
+
+No dummy forms.
+
+No interactions that only look functional.
+
+---
+
+# 18. BACKEND AND DATABASE
+
+Use Supabase.
+
+Create properly structured database tables.
+
+## profiles
+
+- id
+- display_name
+- created_at
+- updated_at
+- preferences
+- audio_preferences
+- accessibility_preferences
+
+## exhibitions
+
+- id
+- slug
+- title
+- subtitle
+- description
+- narrative
+- cover_image
+- environment_config
+- soundscape_config
+- published
+- sort_order
+- created_at
+- updated_at
+
+## artifacts
+
+- id
+- exhibition_id
+- title
+- description
+- artifact_type
+- media_url
+- narrative_content
+- interaction_config
+- sort_order
+- created_at
+
+## visitor_sessions
+
+- id
+- user_id nullable
+- session_token
+- started_at
+- last_activity_at
+- completed_at
+- current_exhibition_id
+- visitor_mode
+
+## visitor_exploration
+
+- id
+- session_id
+- exhibition_id
+- visited_at
+- completed_at
+- time_spent
+- visitor_choices
+
+## artifact_discoveries
+
+- id
+- session_id
+- artifact_id
+- discovered_at
+- examined_at
+
+## personal_reflections
+
+- id
+- user_id nullable
+- session_id
+- exhibition_id nullable
+- content
+- privacy_mode
+- created_at
+- updated_at
+
+## alternative_lives
+
+- id
+- user_id nullable
+- session_id
+- input_data
+- generated_narrative
+- generation_provider
+- created_at
+
+## visitor_preferences
+
+- id
+- user_id nullable
+- session_id
+- music_enabled
+- master_volume
+- music_volume
+- ambient_volume
+- effects_volume
+- reduced_motion
+- preferred_navigation
+- updated_at
+
+## saved_fragments
+
+- id
+- user_id nullable
+- session_id
+- exhibition_id
+- fragment_content
+- created_at
+
+Add:
+
+- Appropriate foreign keys.
+- Indexes.
+- Constraints.
+- Timestamps.
+- Secure access policies.
+
+Use Supabase Row Level Security.
+
+Anonymous visitor data must be separated from authenticated user data.
+
+Users must never be able to access another user's private reflections.
+
+Admin operations must never be available to ordinary visitors.
+
+---
+
+# 19. AUTHENTICATION
+
+The museum should be usable without signing up.
+
+Guest mode:
+
+- Explore exhibitions.
+- Discover artifacts.
+- Create alternative narratives.
+- Write private reflections.
+- Save progress locally.
+- Export their data.
+
+Optional account:
+
+- Email authentication.
+- Magic link if supported.
+- Save museum journey.
+- Sync discoveries.
+- Sync reflections.
+- Continue across devices.
+
+Do not force registration before entering.
+
+The museum must never feel like a lead-generation funnel.
+
+---
+
+# 20. ADMIN CMS
+
+Create a separate protected admin interface.
+
+Admin must be able to:
+
+- Create exhibitions.
+- Edit exhibitions.
+- Delete exhibitions.
+- Publish/unpublish exhibitions.
+- Create artifacts.
+- Edit artifact content.
+- Upload images.
+- Upload audio.
+- Manage soundscapes.
+- Manage exhibition order.
+- Preview exhibitions.
+- Manage curated narrative content.
+- Review basic analytics.
+
+Admin access must be based on secure roles.
+
+Do not implement admin access using a frontend-only hidden route or hardcoded password.
+
+Protect admin operations through server-side authorization and database policies.
+
+---
+
+# 21. ANALYTICS
+
+Implement privacy-respecting analytics.
+
+Track:
+
+- Number of museum visits.
+- Exhibition entry.
+- Exhibition completion.
+- Artifact discovery.
+- Time spent in exhibitions.
+- Exit point.
+- Audio usage.
+- Navigation preferences.
+
+Avoid invasive tracking.
+
+Do not collect unnecessary personal information.
+
+Create an admin analytics dashboard with:
+
+- Most visited exhibitions.
+- Completion rates.
+- Most discovered artifacts.
+- Average visit duration.
+- Visitor journey patterns.
+
+Do not expose individual visitors' private reflections in analytics.
+
+---
+
+# 22. CONTENT MANAGEMENT AND STORY ENGINE
+
+All exhibition content should be editable through the CMS.
+
+Separate:
+
+- Narrative text.
+- Artifact data.
+- Media.
+- Audio.
+- Interaction logic.
+- Environment settings.
+- Closing passages.
+
+Do not hardcode all exhibition content directly inside React components.
+
+Build reusable exhibition rendering components.
+
+Create a content schema and validation.
+
+---
+
+# 23. PERFORMANCE
+
+This project may use WebGL, audio and high-resolution media.
+
+Performance must be considered from the beginning.
+
+Implement:
+
+- Lazy loading.
+- Asset compression.
+- Image optimization.
+- Responsive images.
+- Code splitting.
+- Dynamic imports.
+- Efficient 3D rendering.
+- Low-poly or optimized environment assets.
+- Texture size management.
+- Reduced particle counts on mobile.
+- GPU-aware rendering.
+- Fallback environments.
+- Progressive enhancement.
+- Loading screens.
+- Performance monitoring.
+
+Avoid loading all exhibitions simultaneously.
+
+Load exhibition assets only when needed.
+
+---
+
+# 24. ACCESSIBILITY
+
+Implement:
+
+- Keyboard navigation.
+- Screen reader-friendly labels.
+- Accessible controls.
+- Proper focus management.
+- High contrast.
+- Reduced motion.
+- Text alternatives.
+- Accessible exhibition directory.
+- Audio controls.
+- Captions or transcripts for narrative audio.
+- Escape to exit modal experiences.
+- Clear navigation.
+- Non-3D alternative navigation.
+
+Immersion must never come at the expense of usability.
+
+---
+
+# 25. SECURITY
+
+Implement:
+
+- Secure authentication.
+- Supabase RLS.
+- Server-side API calls.
+- Input validation.
+- Sanitization.
+- Rate limiting.
+- Secure file uploads.
+- Authorization checks.
+- Environment variables.
+- Protected admin routes.
+- API key protection.
+- Abuse prevention for AI generation.
+- Session validation.
+
+Never expose:
+
+- Supabase service-role keys.
+- AI API keys.
+- Private user data.
+- Admin credentials.
+
+Do not rely on frontend checks alone.
+
+---
+
+# 26. PROJECT STRUCTURE
+
+Organize the application into modular components.
+
+Suggested structure:
+
+src/
+  app/
+  components/
+    atmosphere/
+    architecture/
+    artifacts/
+    audio/
+    navigation/
+    typography/
+    transitions/
+    ui/
+  exhibitions/
+    city/
+    unsaid/
+    almost-loved/
+    afraid-to-choose/
+    ordinary-life/
+    didnt-give-up/
+    childhood-house/
+    missed-call/
+    prove-nothing/
+    last-room/
+  features/
+    alternative-life/
+    journal/
+    mirror-room/
+    visitor-session/
+    audio-settings/
+  hooks/
+  lib/
+    supabase/
+    audio/
+    animation/
+    analytics/
+    validation/
+  routes/
+  stores/
+  types/
+  styles/
+  utils/
+
+supabase/
+  migrations/
+  functions/
+  seed/
+
+Use clean architecture.
+
+Avoid massive single files.
+
+Keep components reusable and typed.
+
+---
+
+# 27. DEMO MODE
+
+Create a fully functional demo mode.
+
+A visitor should be able to explore the entire museum without needing:
+
+- An API key.
+- An account.
+- Paid AI access.
+- A backend connection for basic navigation.
+
+Demo mode should include:
+
+- Curated narratives.
+- Predefined alternative lives.
+- Functional artifact discovery.
+- Local persistence.
+- Audio.
+- Exhibition progression.
+- Journal.
+- Mirror Room.
+- Exit receipt.
+
+If the backend is unavailable, gracefully fall back to local storage for non-sensitive demo features.
+
+Clearly distinguish local demo data from synced data.
+
+---
+
+# 28. FINAL QUALITY REQUIREMENTS
+
+Before declaring the project complete, test:
+
+- Can a new visitor enter the museum?
+- Can the visitor navigate every exhibition?
+- Can the visitor return to the lobby?
+- Do all artifacts function?
+- Does audio start only after consent/interaction?
+- Does music fade correctly between rooms?
+- Do volume controls work?
+- Does sound persist between exhibitions?
+- Can visitors mute everything?
+- Can visitors disable animations?
+- Can visitors use mobile?
+- Can visitors navigate using keyboard?
+- Can the visitor generate an alternative life?
+- Does the fallback work without AI?
+- Can the visitor save a reflection?
+- Is private content actually private?
+- Does session progress persist?
+- Can the visitor resume?
+- Does the exit receipt work?
+- Can the visitor export their data?
+- Does the admin CMS work?
+- Are all backend permissions secure?
+- Are there any dead buttons?
+- Are there any fake loading screens?
+- Are there any placeholder texts?
+- Are there any broken assets?
+- Are there any console errors?
+- Does the site work without WebGL?
+- Does the website remain performant on average laptops and mobile devices?
+
+Fix all discovered issues before completion.
+
+---
+
+# 29. BUILD PRIORITIES
+
+Do not attempt to build everything as superficial mockups simultaneously.
+
+Build in phases while keeping the application architecture ready for the complete project.
+
+PHASE 1:
+- Design system.
+- Entrance.
+- Museum lobby.
+- Navigation.
+- Audio system.
+- One fully developed exhibition.
+
+PHASE 2:
+- All remaining exhibitions.
+- Artifact interactions.
+- Museum progression.
+- Discovery tracking.
+
+PHASE 3:
+- Alternative life generator.
+- Journal.
+- Mirror Room.
+- Exit experience.
+
+PHASE 4:
+- Supabase.
+- Authentication.
+- Persistence.
+- CMS.
+- Admin.
+- Analytics.
+
+PHASE 5:
+- Mobile optimization.
+- Performance.
+- Accessibility.
+- Testing.
+- Refinement.
+
+Each phase must result in working functionality.
+
+---
+
+# 30. THE CREATIVE DIRECTIVE
+
+Do not merely satisfy the technical requirements.
+
+Create an experience with the emotional precision of a short film, the visual sophistication of an architectural art installation, and the interaction quality of a premium digital product.
+
+Visitors should feel:
+
+- Curiosity when they enter.
+- Wonder when they explore.
+- Recognition when they discover an artifact.
+- Unease when a story becomes familiar.
+- Reflection when they reach the Mirror Room.
+- Silence when they leave.
+
+Do not explain everything.
+
+Do not make every story tragic.
+
+Some alternative lives should be beautiful.
+
+Some should be disappointing.
+
+Some should be mundane.
+
+Some should reveal that the life you imagined escaping may not have been the life you wanted.
+
+Let the visitor interpret the experience.
+
+The website must feel like a place they remember after closing the browser.
+
+**Build the actual working application. Do not stop at a landing page, design preview, static prototype, or feature checklist.**

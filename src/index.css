@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #090909;
+  --color-charcoal: #141414;
+  --color-stone: #282724;
+  --color-ivory: #E7E0D4;
+  --color-gold: #B39A70;
+  --color-dust: #77736B;
+  --color-softwhite: #F2EFEA;
+
+  --font-display: "Fraunces", "Cormorant Garamond", Georgia, serif;
+  --font-poetic: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #090909;
+    color: #E7E0D4;
+    font-family: var(--font-sans);
+    font-weight: 300;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #090909;
+    color: #E7E0D4;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-poetic {
+    font-family: var(--font-poetic);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 1px solid #B39A70;
+    outline-offset: 3px;
+  }
+}
+
+/* Outlined ghost type that fills smoothly as rooms progress */
+.ghost-type {
+  -webkit-text-stroke: 1px rgba(231, 224, 212, 0.35);
+  color: transparent;
+  transition: color 0.9s ease, -webkit-text-stroke-color 0.9s ease;
+}
+
+.ghost-type-filled {
+  -webkit-text-stroke: 1px rgba(242, 239, 234, 0.9);
+  color: #F2EFEA;
+}
+
+/* Subtle analog film grain overlay */
+.museum-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* Custom museum scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #282724;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #77736B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

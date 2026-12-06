@@ -1,0 +1,6 @@
+{
+  "name": "The Museum of Unlived Lives",
+  "description": "An immersive digital museum exploring the quiet architecture of choices never made, fictional alternative lives, and personal reflection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
